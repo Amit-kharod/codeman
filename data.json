@@ -30,7 +30,7 @@
    "ep": 3,
    "title": "Who Controls Every Domain on the Internet?",
    "video": "https://youtu.be/VmdwQ-Zo7Uc",
-   "publish_at": "2026-11-20T20:00:00+05:30",
+   "publish_at": "2026-11-20T21:00:00+05:30",
    "notes": "https://github.com/Amit-kharod/system-design-notes/tree/main/ep03-dns",
    "thumb": "thumbs/ep03.jpg"
   },
@@ -38,7 +38,7 @@
    "ep": 4,
    "title": "What Exactly Happens When You Text Your Girlfriend? (TCP vs UDP)",
    "video": "https://youtu.be/dI7rIUbGgcw",
-   "publish_at": "2026-11-22T20:00:00+05:30",
+   "publish_at": "2026-11-23T08:00:00+05:30",
    "notes": "https://github.com/Amit-kharod/system-design-notes/tree/main/ep04-tcp-udp",
    "thumb": "thumbs/ep04.jpg"
   }
@@ -90,13 +90,28 @@
    "publish_at": "2026-11-20T20:00:00+05:30"
   },
   {
+   "title": "Every .com Domain Sits in One Company's List: How DNS Began",
+   "video": "https://youtu.be/UNYTwzCci0E",
+   "publish_at": "2026-11-20T22:18:16+05:30"
+  },
+  {
    "title": "The Whole Internet Was Once One Text File",
    "video": "https://youtu.be/zqLnxKPUAPQ",
    "publish_at": "2026-11-21T08:30:00+05:30"
   },
   {
+   "title": "Can You Buy Your Own TLD Like .codeman?",
+   "video": "https://youtu.be/zZiG-zPdYCA",
+   "publish_at": "2026-11-21T08:30:00+05:30"
+  },
+  {
    "title": "4 DNS Interview Questions: Resolver, TTL and google.com",
    "video": "https://youtu.be/FXsH1hGhGdU",
+   "publish_at": "2026-11-21T20:00:00+05:30"
+  },
+  {
+   "title": "Can You Solve This Domain Interview Question? (LeetCode 811)",
+   "video": "https://youtu.be/webfbkD_37A",
    "publish_at": "2026-11-21T20:00:00+05:30"
   },
   {
@@ -106,8 +121,8 @@
   },
   {
    "title": "What If Your Girlfriend Got Only Half Your Text?",
-   "video": "https://youtu.be/XJ9T05JDkyA",
-   "publish_at": "2026-11-22T20:00:00+05:30"
+   "video": "https://youtu.be/uwj4sLjiVro",
+   "publish_at": "2026-11-23T08:00:00+05:30"
   },
   {
    "title": "Why Your Video Call Never Asks for Lost Voice Again",
@@ -125,5 +140,5 @@
    "publish_at": "2026-11-24T20:00:00+05:30"
   }
  ],
- "built": "2026-11-19T19:05:22+05:30"
+ "built": "2026-11-22T23:38:53+05:30"
 }
