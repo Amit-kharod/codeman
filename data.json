@@ -121,7 +121,7 @@
   },
   {
    "title": "What If Your Girlfriend Got Only Half Your Text?",
-   "video": "https://youtu.be/uwj4sLjiVro",
+   "video": "https://youtu.be/svi0oPZ2qxI",
    "publish_at": "2026-11-23T08:00:00+05:30"
   },
   {
@@ -135,10 +135,45 @@
    "publish_at": "2026-11-24T08:30:00+05:30"
   },
   {
-   "title": "4 TCP vs UDP Interview Questions: Handshake, Ports, Games",
-   "video": "https://youtu.be/edh7qrzGh8c",
-   "publish_at": "2026-11-24T20:00:00+05:30"
+   "title": "3 TCP vs UDP Interview Questions: Handshake, Ports, Games",
+   "video": "https://youtu.be/pqZqUvsy81s",
+   "publish_at": "2026-11-24T23:26:00+05:30"
+  },
+  {
+   "title": "AI Agent in 120 Seconds: How LLMs Learned to Use Tools",
+   "video": "https://youtu.be/ZV_hTKyikgI",
+   "publish_at": "2026-11-25T08:30:00+05:30"
+  },
+  {
+   "title": "LLM in 120 Seconds: How ChatGPT Actually Works",
+   "video": "https://youtu.be/P2bMS9u6fg0",
+   "publish_at": "2026-11-26T08:32:26+05:30"
+  },
+  {
+   "title": "CDN in 112 Seconds: How 6.5 Crore People Watched One Match Without Buffering",
+   "video": "https://youtu.be/UAqoL0AFoP4",
+   "publish_at": "2026-11-26T20:30:00+05:30"
+  },
+  {
+   "title": "RAG in 124 Seconds: How ChatGPT Reads Your Own Documents",
+   "video": "https://youtu.be/Fmu4f3kw1jQ",
+   "publish_at": "2026-11-27T09:35:44+05:30"
+  },
+  {
+   "title": "Load Balancer in 127 Seconds: How IRCTC Survives Tatkal at 10 AM",
+   "video": "https://youtu.be/JpoTmLrgcbE",
+   "publish_at": "2026-11-27T20:30:00+05:30"
+  },
+  {
+   "title": "MCP in 60 Seconds: How Claude Talks to Your Website",
+   "video": "https://youtu.be/JUHZ2UgKYN0",
+   "publish_at": "2026-11-28T08:50:00+05:30"
+  },
+  {
+   "title": "Cache in 60 Seconds: Why the Second Search Is Instant",
+   "video": "https://youtu.be/ZBhuhbcbrX4",
+   "publish_at": "2026-11-28T20:30:00+05:30"
   }
  ],
- "built": "2026-11-22T23:38:53+05:30"
+ "built": "2026-11-28T08:20:37+05:30"
 }
