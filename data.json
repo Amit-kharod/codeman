@@ -47,7 +47,7 @@
    "title": "How HTTP Works",
    "video": "https://youtu.be/eHdgR6WDYsI",
    "publish_at": "2026-11-29T20:30:00+05:30",
-   "notes": null,
+   "notes": "https://github.com/Amit-kharod/system-design-notes/tree/main/ep05-http",
    "thumb": "thumbs/ep05.jpg"
   },
   {
@@ -55,7 +55,7 @@
    "title": "HTTP Status Codes, Headers & Cookies Explained | System Design Ki Pathshala Ep 6",
    "video": "https://youtu.be/NPbAgb-joSk",
    "publish_at": "2026-11-30T20:30:00+05:30",
-   "notes": null,
+   "notes": "https://github.com/Amit-kharod/system-design-notes/tree/main/ep06-status-headers-cookies",
    "thumb": "thumbs/ep06.jpg"
   },
   {
@@ -63,7 +63,7 @@
    "title": "HTTP/1.1 vs HTTP/2 vs HTTP/3 Explained | System Design Ki Pathshala Ep 7",
    "video": "https://youtu.be/rj2QsQdeYt8",
    "publish_at": "2026-12-02T20:30:00+05:30",
-   "notes": null,
+   "notes": "https://github.com/Amit-kharod/system-design-notes/tree/main/ep07-http-versions",
    "thumb": "thumbs/ep07.jpg"
   },
   {
@@ -71,8 +71,16 @@
    "title": "How HTTPS Works",
    "video": "https://youtu.be/69YapK_UNQA",
    "publish_at": "2026-12-04T20:30:00+05:30",
-   "notes": null,
+   "notes": "https://github.com/Amit-kharod/system-design-notes/tree/main/ep08-https",
    "thumb": "thumbs/ep08.jpg"
+  },
+  {
+   "ep": 9,
+   "title": "OSI Model & TCP/IP Layers Explained | System Design Ki Pathshala Ep 9",
+   "video": "https://youtu.be/WgIz9qo7n8k",
+   "publish_at": "2026-12-06T20:30:00+05:30",
+   "notes": "https://github.com/Amit-kharod/system-design-notes/tree/main/ep09-osi-layers",
+   "thumb": "thumbs/ep09.jpg"
   }
  ],
  "shorts": [
@@ -247,5 +255,5 @@
    "publish_at": "2026-12-06T09:00:00+05:30"
   }
  ],
- "built": "2026-12-02T23:34:58+05:30"
+ "built": "2026-12-06T18:40:39+05:30"
 }
