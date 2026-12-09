@@ -87,7 +87,7 @@
    "title": "What Happens When You Type a URL? | System Design Ki Pathshala Ep 10",
    "video": "https://youtu.be/uF2A3ME6sBM",
    "publish_at": "2026-12-08T20:30:00+05:30",
-   "notes": null,
+   "notes": "https://github.com/Amit-kharod/system-design-notes/tree/main/ep10-type-a-url",
    "thumb": "thumbs/ep10.jpg"
   },
   {
@@ -95,7 +95,7 @@
    "title": "Latency vs Throughput Explained | System Design Ki Pathshala Ep 11",
    "video": "https://youtu.be/Uk0eiJr6R7w",
    "publish_at": "2026-12-09T20:30:00+05:30",
-   "notes": null,
+   "notes": "https://github.com/Amit-kharod/system-design-notes/tree/main/ep11-latency-throughput",
    "thumb": "thumbs/ep11.jpg"
   }
  ],
@@ -271,5 +271,5 @@
    "publish_at": "2026-12-06T09:00:00+05:30"
   }
  ],
- "built": "2026-12-09T09:53:03+05:30"
+ "built": "2026-12-09T10:32:43+05:30"
 }
