@@ -153,6 +153,14 @@
    "publish_at": "2026-12-21T20:30:00+05:30",
    "notes": null,
    "thumb": "thumbs/ep18.jpg"
+  },
+  {
+   "ep": 19,
+   "title": "Cache Eviction Explained",
+   "video": "https://youtu.be/h8wxZJlDFOU",
+   "publish_at": "2026-12-22T20:30:00+05:30",
+   "notes": null,
+   "thumb": "thumbs/ep19.jpg"
   }
  ],
  "shorts": [
@@ -327,5 +335,5 @@
    "publish_at": "2026-12-06T09:00:00+05:30"
   }
  ],
- "built": "2026-12-20T18:45:09+05:30"
+ "built": "2026-12-21T01:15:55+05:30"
 }
