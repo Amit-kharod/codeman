@@ -145,6 +145,14 @@
    "publish_at": "2026-12-17T20:30:00+05:30",
    "notes": null,
    "thumb": "thumbs/ep17.jpg"
+  },
+  {
+   "ep": 18,
+   "title": "Redis Caching Explained",
+   "video": "https://youtu.be/XGv1OmBtMi8",
+   "publish_at": "2026-12-21T20:30:00+05:30",
+   "notes": null,
+   "thumb": "thumbs/ep18.jpg"
   }
  ],
  "shorts": [
@@ -319,5 +327,5 @@
    "publish_at": "2026-12-06T09:00:00+05:30"
   }
  ],
- "built": "2026-12-16T16:42:02+05:30"
+ "built": "2026-12-20T18:45:09+05:30"
 }
