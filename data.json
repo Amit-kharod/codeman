@@ -185,6 +185,14 @@
    "publish_at": "2026-12-25T20:30:00+05:30",
    "notes": null,
    "thumb": "thumbs/ep22.jpg"
+  },
+  {
+   "ep": 23,
+   "title": "Availability Explained",
+   "video": "https://youtu.be/hVkBSJAwleQ",
+   "publish_at": "2026-12-26T20:30:00+05:30",
+   "notes": null,
+   "thumb": "thumbs/ep23.jpg"
   }
  ],
  "shorts": [
@@ -359,5 +367,5 @@
    "publish_at": "2026-12-06T09:00:00+05:30"
   }
  ],
- "built": "2026-12-21T15:57:05+05:30"
+ "built": "2026-12-22T01:20:55+05:30"
 }
