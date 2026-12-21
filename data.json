@@ -169,6 +169,14 @@
    "publish_at": "2026-12-23T20:30:00+05:30",
    "notes": null,
    "thumb": "thumbs/ep20.jpg"
+  },
+  {
+   "ep": 21,
+   "title": "CDN Explained",
+   "video": "https://youtu.be/I6W6C1wZDGc",
+   "publish_at": "2026-12-24T20:30:00+05:30",
+   "notes": null,
+   "thumb": "thumbs/ep21.jpg"
   }
  ],
  "shorts": [
@@ -343,5 +351,5 @@
    "publish_at": "2026-12-06T09:00:00+05:30"
   }
  ],
- "built": "2026-12-21T03:04:14+05:30"
+ "built": "2026-12-21T12:40:27+05:30"
 }
