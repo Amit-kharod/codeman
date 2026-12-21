@@ -177,6 +177,14 @@
    "publish_at": "2026-12-24T20:30:00+05:30",
    "notes": null,
    "thumb": "thumbs/ep21.jpg"
+  },
+  {
+   "ep": 22,
+   "title": "Video Streaming Explained",
+   "video": "https://youtu.be/QZCeyYOlunI",
+   "publish_at": "2026-12-25T20:30:00+05:30",
+   "notes": null,
+   "thumb": "thumbs/ep22.jpg"
   }
  ],
  "shorts": [
@@ -351,5 +359,5 @@
    "publish_at": "2026-12-06T09:00:00+05:30"
   }
  ],
- "built": "2026-12-21T12:40:27+05:30"
+ "built": "2026-12-21T15:57:05+05:30"
 }
